@@ -11,7 +11,7 @@ authors = [
 urls = { Homepage = "https://github.com/jma127/pcu" }
 dependencies = [
     "colorama>=0.4,<1",
-    "filelock>=3,<4",
+    "filelock>=3,<5",
     "inflection>=0.5,<1",
     "pyyaml>=6,<7",
 ]
